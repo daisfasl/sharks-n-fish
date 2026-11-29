@@ -75,7 +75,7 @@ const chart = `
           <div class="stat"><span>Worst night</span><b class={sign(s.worst)}>{money(s.worst)}</b></div>
           <div class="stat"><span>Streak</span><b>{s.streak}</b></div>
         </div>
-        <div class="kicker">Running total, game by game</div>
+        <div class="kicker">Running total</div>
         <svg class="chart" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${p.name}'s running total`} set:html={chart} />
         <div class="log-wrap">
         <table class="log">
