@@ -81,13 +81,13 @@ const SHOW_GAMES = 6;
                   <span class={`tag ${s.total >= 0 ? 'shark-tag' : 'fish-tag'}`} title={s.total >= 0 ? 'Shark' : 'Fish'}>
                     <Sticker kind={s.total >= 0 ? 'fin' : 'minifish'} />
                   </span>
+                  {s === shark && <span class="stamp sea">Shark</span>}
+                  {s === fish && <span class="stamp">Fish</span>}
                 </span>
                 {s.player.nickname && <span class="nk">“{s.player.nickname}”</span>}
               </span>
-              <span class="meta">{s.gp} games · ROI {pct(s.roi)}<br />{s.winRate}% wins · streak {s.streak}</span>
+              <span class="meta">{s.gp} game{s.gp === 1 ? '' : 's'} · ROI {pct(s.roi)}<br />{s.winRate}% wins · streak {s.streak}</span>
               <Dymo n={s.total} />
-              {s === shark && <span class="stamp sea">Shark</span>}
-              {s === fish && <span class="stamp">Fish</span>}
             </button>
           </li>
         ))}

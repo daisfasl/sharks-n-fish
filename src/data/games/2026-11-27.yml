@@ -1,0 +1,12 @@
+date: 2026-11-27
+title: "leo trash"
+stakes: "0.25/0.25"
+results:
+  - { player: nicole, buyin: 25, cashout: 39.25 }
+  - { player: jaden,  buyin: 25, cashout: 65 }
+  - { player: evan,   buyin: 50, cashout: 42.25 }
+  - { player: korey,  buyin: 50, cashout: 42.25 }
+  - { player: andre,  buyin: 25, cashout: 28 }
+  - { player: jacob,  buyin: 25, cashout: 31 }
+  - { player: leo,    buyin: 50, cashout: 27.25 }
+  - { player: ren,    buyin: 25, cashout: 0 }

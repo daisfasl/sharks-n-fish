@@ -173,7 +173,7 @@ section { scroll-margin-top: 20px; }
 .shark-tag { color: var(--sea); }
 .fish-tag { color: var(--red); }
 .meta { font: 12px var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: right; line-height: 1.5; }
-.rank-row .stamp { right: 28%; top: 12px; }
+.rank-row .stamp { position: static; font-size: 11px; padding: 1px 7px; margin-left: 6px; transform: rotate(-6deg); }
 .hint { margin-top: 14px; font: 13px var(--f-type); color: var(--muted); text-align: center; }
 
 /* ---------- game history ---------- */
@@ -315,7 +315,7 @@ footer {
   .who .nk { font-size: 12px; }
   .tag { width: 20px; }
   .meta { display: none; }
-  .rank-row .stamp { right: 8px; top: -6px; font-size: 10px; }
+  .rank-row .stamp { font-size: 9px; padding: 1px 5px; margin-left: 2px; border-width: 2px; }
   .games { grid-template-columns: 1fr; }
   .statgrid { grid-template-columns: repeat(2, 1fr); }
   .hide-xs { display: none; }

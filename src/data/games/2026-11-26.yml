@@ -1,0 +1,11 @@
+date: 2026-11-26
+title: "bruh"
+stakes: "0.25/0.25"
+results:
+  - { player: andre,  buyin: 25, cashout: 41.75 }
+  - { player: jacob,  buyin: 50, cashout: 34 }
+  - { player: jaden,  buyin: 25, cashout: 37.75 }
+  - { player: evan,   buyin: 50, cashout: 0 }
+  - { player: nicole, buyin: 50, cashout: 91.75 }
+  - { player: melody, buyin: 25, cashout: 16.75 }
+  - { player: korey,  buyin: 25, cashout: 28 }
