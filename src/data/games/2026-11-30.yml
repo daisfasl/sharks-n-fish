@@ -1,0 +1,13 @@
+date: 2026-11-30
+title: "RIP KADEN"
+stakes: "0.10/0.20"
+results:
+  - { player: nicole, buyin: 25, cashout: 65.6 }
+  - { player: ethan,  buyin: 25, cashout: 61 }
+  - { player: jacob,  buyin: 25, cashout: 58.7 }
+  - { player: andre,  buyin: 25, cashout: 38.5 }
+  - { player: jaden,  buyin: 50, cashout: 30.9 }
+  - { player: evan,   buyin: 50, cashout: 25.30 }
+  - { player: korey,  buyin: 50, cashout: 20 }
+  - { player: liam,   buyin: 25, cashout: 0 }
+  - { player: kaden,  buyin: 25, cashout: 0 }
