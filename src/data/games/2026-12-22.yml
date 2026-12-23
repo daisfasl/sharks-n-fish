@@ -1,0 +1,13 @@
+date: 2026-12-22
+title: "tragic day"
+stakes: "0.10/0.20"
+results:
+  - { player: nicole, buyin: 50, cashout: 239.40 }
+  - { player: evan,   buyin: 50, cashout: 87.90 }
+  - { player: ben,    buyin: 25, cashout: 39.70 }
+  - { player: brian,  buyin: 25, cashout: 0 }
+  - { player: andre,  buyin: 25, cashout: 0 }
+  - { player: jaden,  buyin: 50, cashout: 18.90 }
+  - { player: ethan,  buyin: 64, cashout: 28.10 }
+  - { player: jacob,  buyin: 50, cashout: 0 }
+  - { player: liam,   buyin: 75, cashout: 0 }
