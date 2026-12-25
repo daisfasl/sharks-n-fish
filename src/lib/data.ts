@@ -11,7 +11,7 @@ export type Player = { id: string; name: string; nickname?: string; bio?: string
 export type Row = { player: string; buyin: number; cashout: number; net: number };
 export type Game = {
   id: string; no: number; date: string; title?: string; location?: string; stakes?: string;
-  notes?: string; rake: number; rows: Row[]; pot: number;
+  notes?: string; rake: number; unaccounted: number; rows: Row[]; pot: number;
 };
 export type LogEntry = Row & { game: Game };
 export type Stats = {
@@ -53,14 +53,15 @@ export const games: Game[] = gameFiles
     });
     if (rows.length < 2) problems.push(`${where}: needs at least two results`);
     const rake = Number(data.rake ?? 0);
-    const off = round2(rows.reduce((a, r) => a + r.net, 0) + rake);
+    const unaccounted = Number(data.unaccounted ?? 0); // missing money nobody can explain; shown as a footnote
+    const off = round2(rows.reduce((a, r) => a + r.net, 0) + rake + unaccounted);
     if (off !== 0)
       problems.push(`${where}: doesn't balance. Cash-outs are ${off > 0 ? 'over' : 'under'} buy-ins by ${cash(off)}. ` +
-        `Check the numbers (or add "rake: X" if money left the table, e.g. pizza).`);
+        `Check the numbers (or add "rake: X" if money left the table, e.g. pizza, or "unaccounted: X" if nobody knows).`);
     return {
       id: date, no: 0, date, title: data.title ? String(data.title) : undefined,
       location: data.location, stakes: data.stakes, notes: data.notes,
-      rake, rows: rows.sort((a, b) => b.net - a.net), pot: round2(rows.reduce((a, r) => a + r.buyin, 0)),
+      rake, unaccounted, rows: rows.sort((a, b) => b.net - a.net), pot: round2(rows.reduce((a, r) => a + r.buyin, 0)),
     };
   })
   .sort((a, b) => a.date.localeCompare(b.date));

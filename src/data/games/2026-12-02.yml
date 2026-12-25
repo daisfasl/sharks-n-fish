@@ -1,10 +1,10 @@
 date: 2026-12-02
 title: "geeg"
 stakes: "0.10/0.20"
+unaccounted: 15.90   # cash-outs are this much under buy-ins; delete once it's explained
 results:
   - { player: liam,   buyin: 25, cashout: 66.70 }
   - { player: jaden,  buyin: 50, cashout: 64.60 }
-  - { player: ethan,  buyin: 25, cashout: 40.90 }
   - { player: korey,  buyin: 25, cashout: 33.90 }
   - { player: jacob,  buyin: 25, cashout: 21 }
   - { player: evan,   buyin: 35, cashout: 0 }

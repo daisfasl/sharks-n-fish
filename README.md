@@ -31,7 +31,8 @@ file** → paste → **Commit changes**. That's it.
 The build checks every game before publishing. If the cash-outs don't add up to the buy-ins,
 or a name is misspelled, the update stops and the Actions tab tells you exactly which file and
 what's wrong, so a typo never reaches the leaderboard. If some money really did leave the table
-(pizza, a tip), add `rake: 15` to the game file.
+(pizza, a tip), add `rake: 15` to the game file. If money is missing and nobody knows why, add
+`unaccounted: 15` instead, which puts a footnote on the game.
 
 ## New player
 

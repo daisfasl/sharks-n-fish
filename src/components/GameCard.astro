@@ -41,6 +41,7 @@ const name = (id: string) => playerById.get(id)!.name;
       </tbody>
     </table>
     {game.rake > 0 && <p class="rake">{cash(game.rake)} left the table (rake / snacks)</p>}
+    {game.unaccounted > 0 && <p class="rake">* {cash(game.unaccounted)} unaccounted for</p>}
     {game.notes && <p class="notes"><b>Dealer's notes:</b> {game.notes}</p>}
   </article>
 </div>
